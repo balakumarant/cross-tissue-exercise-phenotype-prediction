@@ -1,0 +1,3 @@
+| Assay & Tissue Evaluated | Feature Selection Method | Number of Cross-Validation Folds | Mean Features Selected per Fold | Mean Pairwise Jaccard Similarity | Median Pairwise Jaccard Similarity | Minimum Jaccard Similarity | Maximum Jaccard Similarity | Biological Stability Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RNA-Seq Gastrocnemius (SKMGN, 13,774 genes) | ElasticNet Regularization (α = 0.5, ℓ₁ ratio = 0.7) | 25 | 82.2 ± 8.9 | 0.1772 | 0.1618 | 0.0373 | 0.5981 | Severe Instability (< 0.20 threshold; no stable biomarker panel) |

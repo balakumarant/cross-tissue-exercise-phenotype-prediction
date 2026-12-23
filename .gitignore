@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Large experiment outputs
+*.mp4
+*.mov
+frames/
+images/
+model/
+colmap_workspace/
+sparse/
+undistorted/
+office_*/
+living_room_*/
+bedroom_*/
+*_splat/
+
+# Dev artifacts
+.cursor/
+.claude/
+chatgpt_conv.md
+render_webview.py
+render_initial_view.py
+render_novel_views.py
+clean_ply.py
+clean_ply_cap_scales.py
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+reconstruction-server.zip
+reconstruction-server-fixed.zip
+
+# Sensitive environment files
+.env
+.env.*
+!.env.example
+
+# Unrelated RoomSplat project files
+competition-web/
+cpu-reconstruction/
+reconstruction-server/
+roomsplat/
+docs/
+lib/
+
+# Unrelated archives and artifacts
+*.zip
+CLOUD_GPU_DEPLOYMENT.md
+COMPETITION_ARCHITECTURE.md
+ROOMSPLAT_ANALYSIS.md
+ROOMSPLAT_PROJECT_ANALYSIS.md
+ZIP_ARCHIVE_VALIDATION_REPORT.md
+output.txt
+
+# Unrelated RoomSplat notebook assets
+notebook/
+
+# External research datasets - retain locally, do not redistribute yet
+/data/*
+!/data/README.md
+
+# Downloaded GEO source files
+/GSE*_full.txt
+/GSE*.html
+stage8_full_model_completion/05_robustness/robustness_analysis_original_backup.py

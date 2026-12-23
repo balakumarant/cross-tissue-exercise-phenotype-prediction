@@ -1,0 +1,107 @@
+{
+  "pipeline_title": "MoTrPAC Exercise Adaptation Stage 8 Full Model Completion",
+  "execution_start": "2026-10-30T19:38:13.713028",
+  "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "steps": [
+    {
+      "step_id": "02_preprocessing",
+      "step_name": "Leakage-Free Preprocessing Audit",
+      "script": "stage8_full_model_completion/02_preprocessing/preprocessing_validation.py",
+      "start_time": "2026-10-30T19:38:13.713041",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/02_preprocessing/leakage_validation_report.md"
+      ],
+      "elapsed_seconds": 18.240718841552734,
+      "stdout_tail": "Preprocessing operations (centering, scaling, IQR selection, PCA) strictly fit on training data.\n\n--- Check 4: Cross-Tissue Sample Alignment ---\nPASS: 100% complete, verified cross-tissue sample-to-animal alignment across all 30 animals.\n\n=== ALL LEAKAGE AND INTEGRITY CHECKS PASSED SUCCESSFULLY ===\n"
+    },
+    {
+      "step_id": "03_primary_model",
+      "step_name": "Primary Model Reproduction & Benchmarking",
+      "script": "stage8_full_model_completion/03_primary_model/final_primary_model.py",
+      "start_time": "2026-10-30T19:38:31.955666",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/03_primary_model/primary_model_metrics.csv",
+        "stage8_full_model_completion/03_primary_model/primary_model_fold_predictions.csv"
+      ],
+      "elapsed_seconds": 8.298919677734375,
+      "stdout_tail": "epeat-Mean RMSE: 1.6668 +/- 0.0381 %\nRepeat-Mean R2:   0.6393 +/- 0.0166\nRepeat-Mean r:    0.8033 +/- 0.0106\nPooled OOF RMSE:  1.6588 %\nPooled OOF R2:    0.6429\nCalibration:      Slope = 1.1117, Intercept = 0.0673\n\nSaved primary_model_metrics.csv and primary_model_fold_predictions.csv successfully.\n"
+    },
+    {
+      "step_id": "04_transcriptomic_models",
+      "step_name": "Multi-Tissue Transcriptomic Model Suite",
+      "script": "stage8_full_model_completion/04_transcriptomic_models/run_tx_comparison.py",
+      "start_time": "2026-10-30T19:38:40.256313",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/04_transcriptomic_models/transcriptomic_model_comparison.csv"
+      ],
+      "elapsed_seconds": 76.00377082824707,
+      "stdout_tail": "t RMSE: 2.280 +/- 0.097 | R2: 0.324 | Delta R2 vs M1: -0.315\nTx_PLS_Tuned           | Repeat RMSE: 1.615 +/- 0.063 | R2: 0.661 | Delta R2 vs M1: +0.022\nTx_ElasticNet_Direct   | Repeat RMSE: 1.853 +/- 0.143 | R2: 0.552 | Delta R2 vs M1: -0.088\n\nSaved transcriptomic_model_comparison.csv successfully.\n"
+    },
+    {
+      "step_id": "05_robustness",
+      "step_name": "Comprehensive Robustness and Sensitivity Suite",
+      "script": "stage8_full_model_completion/05_robustness/robustness_analysis.py",
+      "start_time": "2026-10-30T19:39:56.260882",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/05_robustness/robustness_results.csv"
+      ],
+      "elapsed_seconds": 115.255779504776,
+      "stdout_tail": "Running Robustness and Sensitivity Suite...\nRobustness analysis complete. 59 configurations evaluated. Saved to stage8_full_model_completion/05_robustness\\robustness_results.csv\n"
+    },
+    {
+      "step_id": "06_individual_predictions",
+      "step_name": "Individual Animal Prediction and Error Analysis",
+      "script": "stage8_full_model_completion/06_individual_predictions/generate_individual_predictions.py",
+      "start_time": "2026-10-30T19:41:51.517509",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/06_individual_predictions/individual_animal_predictions.csv"
+      ],
+      "elapsed_seconds": 12.935331106185913,
+      "stdout_tail": "Saved stage8_full_model_completion/06_individual_predictions\\individual_animal_predictions.csv with 60 individual animal records.\nGenerated all individual prediction plots in stage8_full_model_completion/06_individual_predictions\\individual_prediction_plots.\n"
+    },
+    {
+      "step_id": "07_uncertainty_calibration",
+      "step_name": "Uncertainty Calibration and Prediction Intervals",
+      "script": "stage8_full_model_completion/07_uncertainty_calibration/run_calibration_analysis.py",
+      "start_time": "2026-10-30T19:42:04.453320",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/07_uncertainty_calibration/calibration_analysis.csv"
+      ],
+      "elapsed_seconds": 3.5623779296875,
+      "stdout_tail": ".000000\n3        delta_vo2max  ...                   0.006667\n4  delta_pct_body_fat  ...                   0.105000\n5  delta_pct_body_fat  ...                  -0.020000\n6  delta_pct_body_fat  ...                   0.000000\n7  delta_pct_body_fat  ...                  -0.016667\n\n[8 rows x 5 columns]\n"
+    },
+    {
+      "step_id": "08_statistical_validation",
+      "step_name": "Formal Hypothesis Testing and Statistical Comparisons",
+      "script": "stage8_full_model_completion/08_statistical_validation/run_model_comparisons.py",
+      "start_time": "2026-10-30T19:42:08.016990",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/08_statistical_validation/model_comparison_tests.csv"
+      ],
+      "elapsed_seconds": 14.804139614105225,
+      "stdout_tail": "lta_vo2max  ...         4.223048e-04\n5  delta_pct_body_fat  ...         6.895021e-02\n6  delta_pct_body_fat  ...         2.888411e-01\n7  delta_pct_body_fat  ...         4.587438e-02\n8  delta_pct_body_fat  ...         0.000000e+00\n9  delta_pct_body_fat  ...         4.709376e-07\n\n[10 rows x 6 columns]\n"
+    },
+    {
+      "step_id": "10_architecture_render",
+      "step_name": "System Architecture Diagram Generation",
+      "script": "stage8_full_model_completion/10_reproducibility/render_architecture_diagram.py",
+      "start_time": "2026-10-30T19:42:22.821564",
+      "status": "SUCCESS",
+      "outputs": [
+        "stage8_full_model_completion/10_reproducibility/final_model_architecture.png"
+      ],
+      "elapsed_seconds": 3.0237135887145996,
+      "stdout_tail": "Generated architecture diagram at stage8_full_model_completion/10_reproducibility\\final_model_architecture.png\n"
+    }
+  ],
+  "overall_status": "SUCCESS",
+  "execution_end": "2026-10-30T19:42:25.845998",
+  "total_elapsed_seconds": 252.13295936584473
+}

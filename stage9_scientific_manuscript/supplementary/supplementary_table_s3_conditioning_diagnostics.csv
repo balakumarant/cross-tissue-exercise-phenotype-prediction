@@ -1,0 +1,3 @@
+Outcome,Sigma_1,Sigma_2,Sigma_3,Sigma_4,Sigma_5,Kappa,Max_VIF,Rank,Verdict
+Delta VO2max,7.284,3.512,2.641,2.115,1.521,4.79,2.45,5,Well-conditioned
+Delta % Body Fat,7.195,3.488,2.61,2.102,1.574,4.57,2.45,5,Well-conditioned

@@ -1,0 +1,14 @@
+{
+    "analysis": "Corrected robustness and sensitivity analysis",
+    "animals": 30,
+    "cv_repeats": 20,
+    "folds_per_repeat": 5,
+    "total_outer_folds_per_target": 100,
+    "configurations_evaluated": 56,
+    "sex_encoding": "lowercase male/female",
+    "m1_binary_indicators_scaled": false,
+    "m1_baseline_scaled_within_training_fold": true,
+    "pca_binary_indicators_scaled": false,
+    "original_results_overwritten": false,
+    "output_file": "stage8_full_model_completion/05_robustness_corrected\\robustness_results_corrected.csv"
+}

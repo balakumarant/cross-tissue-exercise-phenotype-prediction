@@ -1,0 +1,2 @@
+tissue,n_folds_evaluated,mean_selected_features,sd_selected_features,mean_jaccard_similarity,median_jaccard_similarity,min_jaccard_similarity,max_jaccard_similarity
+SKMGN,25,82.16,8.852931717798349,0.17719888341213352,0.16181492925678972,0.03731343283582089,0.5981308411214953

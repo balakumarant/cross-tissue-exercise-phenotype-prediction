@@ -1,0 +1,23 @@
+outcome_name,model_id,model_description,repeat_mean_rmse,repeat_sd_rmse,repeat_mean_mae,repeat_sd_mae,repeat_mean_r2,repeat_sd_r2,repeat_mean_pearson_r,delta_rmse_vs_m1,delta_r2_vs_m1,pooled_oof_rmse,pooled_oof_mae,pooled_oof_r2,pooled_oof_pearson_r,calibration_slope,calibration_intercept
+delta_vo2max,M1_Baseline,Phenotypic Baseline (Group + Sex + Baseline),4.4805,0.1335,3.6746,0.1363,0.6882,0.0187,0.8396,0.0,0.0,4.4565,3.6586,0.6918,0.8423,1.1869,-0.4618
+delta_vo2max,M2a_SKMGN,M1 + Gastrocnemius (2 PCs),6.6321,0.201,5.425,0.1988,0.3169,0.0418,0.5781,2.1516,-0.3713,6.5593,5.3751,0.3324,0.5988,1.3694,-1.059
+delta_vo2max,M2b_SKMVL,M1 + Vastus Lateralis (2 PCs),6.1133,0.1938,4.7233,0.1723,0.4196,0.0369,0.6549,1.6328,-0.2687,6.0489,4.672,0.4323,0.6653,1.1811,-0.5116
+delta_vo2max,M3a_WATSC,M1 + Subcutaneous WAT (2 PCs),6.5833,0.1584,5.3335,0.153,0.3271,0.0328,0.6443,2.1028,-0.3611,6.5403,5.3047,0.3363,0.6675,1.9798,-2.8712
+delta_vo2max,M3b_BAT,M1 + Brown Adipose (2 PCs),7.1541,0.2568,5.4546,0.1287,0.2049,0.0575,0.4767,2.6736,-0.4834,7.1133,5.4175,0.2149,0.4932,1.5115,-1.6876
+delta_vo2max,M4a_SKMGN_WATSC,M1 + Gastrocnemius + Subcutaneous WAT (4 PCs),7.2353,0.2725,5.8123,0.2729,0.1866,0.0617,0.439,2.7548,-0.5016,7.0229,5.7027,0.2347,0.4977,1.2969,-0.8581
+delta_vo2max,M4b_SKMVL_WATSC,M1 + Vastus Lateralis + Subcutaneous WAT (4 PCs),6.3179,0.2498,4.8768,0.2101,0.3797,0.0502,0.6251,1.8374,-0.3085,6.2047,4.7771,0.4026,0.6469,1.2335,-0.9398
+delta_vo2max,M4c_SKMGN_BAT,M1 + Gastrocnemius + Brown Adipose (4 PCs),7.7841,0.2525,6.0058,0.2068,0.0589,0.0608,0.2915,3.3036,-0.6294,7.6911,5.9521,0.0821,0.3084,0.7529,0.3628
+delta_vo2max,M4d_SKMVL_BAT,M1 + Vastus Lateralis + Brown Adipose (4 PCs),6.8828,0.2835,5.1485,0.2215,0.2637,0.0601,0.5165,2.4023,-0.4245,6.7978,5.0997,0.283,0.5329,1.0579,-0.2659
+delta_vo2max,Tx_PLS_Tuned,M1 + Multi-Tissue PLS Latent Component,4.516,0.1329,3.7231,0.149,0.6833,0.0187,0.8333,0.0355,-0.005,4.4728,3.6854,0.6896,0.838,1.1544,-0.3686
+delta_vo2max,Tx_ElasticNet_Direct,M1 + Multi-Tissue Direct ElasticNet (2000 Genes),5.1987,0.3142,4.2834,0.2957,0.5792,0.0523,0.768,0.7182,-0.1091,5.0039,4.1297,0.6115,0.794,1.2094,-0.4951
+delta_pct_body_fat,M1_Baseline,Phenotypic Baseline (Group + Sex + Baseline),1.6668,0.0381,1.2655,0.0307,0.6393,0.0166,0.8033,0.0,0.0,1.6588,1.2577,0.6429,0.8059,1.1117,0.0673
+delta_pct_body_fat,M2a_SKMGN,M1 + Gastrocnemius (2 PCs),1.9751,0.0735,1.5647,0.0621,0.4931,0.038,0.7136,0.3083,-0.1462,1.9484,1.5443,0.5074,0.7272,1.2511,0.1753
+delta_pct_body_fat,M2b_SKMVL,M1 + Vastus Lateralis (2 PCs),2.0756,0.0661,1.6975,0.0619,0.4404,0.0353,0.6757,0.4087,-0.1989,2.054,1.6709,0.4525,0.6882,1.2676,0.1271
+delta_pct_body_fat,M3a_WATSC,M1 + Subcutaneous WAT (2 PCs),2.1463,0.0402,1.8643,0.036,0.402,0.0226,0.6459,0.4795,-0.2373,2.1317,1.8563,0.4103,0.6551,1.2615,0.0701
+delta_pct_body_fat,M3b_BAT,M1 + Brown Adipose (2 PCs),2.3652,0.0888,1.8813,0.0459,0.2731,0.0541,0.5422,0.6984,-0.3662,2.3468,1.8757,0.2853,0.5598,1.4272,0.222
+delta_pct_body_fat,M4a_SKMGN_WATSC,M1 + Gastrocnemius + Subcutaneous WAT (4 PCs),2.1353,0.1586,1.7259,0.1339,0.4052,0.0884,0.6407,0.4685,-0.2341,2.0422,1.6385,0.4588,0.6795,1.0844,0.0084
+delta_pct_body_fat,M4b_SKMVL_WATSC,M1 + Vastus Lateralis + Subcutaneous WAT (4 PCs),2.1272,0.1234,1.7623,0.1036,0.4109,0.0684,0.6434,0.4603,-0.2283,2.077,1.7382,0.4402,0.6661,1.0916,0.1072
+delta_pct_body_fat,M4c_SKMGN_BAT,M1 + Gastrocnemius + Brown Adipose (4 PCs),2.1845,0.0723,1.6965,0.0594,0.3801,0.0412,0.6214,0.5176,-0.2592,2.1476,1.6688,0.4015,0.6426,1.1882,0.2096
+delta_pct_body_fat,M4d_SKMVL_BAT,M1 + Vastus Lateralis + Brown Adipose (4 PCs),2.2799,0.0971,1.8303,0.0758,0.3243,0.058,0.5743,0.613,-0.315,2.236,1.789,0.3512,0.6025,1.2207,0.1237
+delta_pct_body_fat,Tx_PLS_Tuned,M1 + Multi-Tissue PLS Latent Component,1.6149,0.0629,1.2359,0.0496,0.6611,0.0266,0.8143,-0.0519,0.0218,1.5921,1.2134,0.6711,0.8195,0.9742,-0.0183
+delta_pct_body_fat,Tx_ElasticNet_Direct,M1 + Multi-Tissue Direct ElasticNet (2000 Genes),1.8534,0.1431,1.466,0.1092,0.5517,0.0692,0.7443,0.1865,-0.0876,1.7503,1.385,0.6024,0.7785,1.0816,0.0094

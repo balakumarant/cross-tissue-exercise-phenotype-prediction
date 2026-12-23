@@ -1,0 +1,7 @@
+| Diagnostic Dimension | Analytical Evaluation | Evaluated Model | Observed Value / Metric | Stability Benchmark / Threshold | Assessment Verdict |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Matrix Conditioning | Singular Value Decomposition (SVD) | M1 Design Matrix (dim 30x5) | Delta VO2max kappa = 4.79; Delta %BF kappa = 4.57 (Rank = 5) | kappa < 30 (Well-conditioned) | Excellent conditioning; zero collinearity risk |
+| Multicollinearity | Variance Inflation Factor (VIF) | M1 Predictors (Group, Sex, Baseline) | Group 4w = 1.34; Group 8w = 1.37; Sex Male = 1.08; Baseline = 2.45 | VIF < 5.0 (No problematic inflation) | All predictors independent; uninflated coefficient variances |
+| Feature Selection Stability | Pairwise Jaccard Index across 25 Folds | ElasticNet on Gastrocnemius (13,774 genes) | Mean Jaccard = 0.1772 ± 0.0815 (Median = 0.1618, Min = 0.0373, Max = 0.5981) | Jaccard > 0.50 for robust biomarker panel | Severe instability; 0 genes selected in 100% of folds, 3 genes in >50% |
+| Resampling Robustness | Repeated CV vs LOOCV Concordance | M1 Ridge alpha=1.0 | Delta VO2max R2 diff = 0.0139; Delta %BF R2 diff = 0.0362 | Delta R2 < 0.05 across splitting schemes | Complete resampling invariance confirmed |
+| Sex Interaction Exploration | OLS / HC3 Robust Standard Errors | Group x Sex Full Factorial on Delta %BF | gamma_8wxmale = -2.75 % pts (SE=1.20, p=0.0310, HC3 p=0.0298) | Bonferroni alpha = 0.0071 (7 tests) | Exploratory only; non-significant after family-wise correction |

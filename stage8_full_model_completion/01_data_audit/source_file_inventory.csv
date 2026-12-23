@@ -1,0 +1,22 @@
+file_path,description,file_size_bytes,last_modified,row_count,column_count,integrity_status
+data/motrpac/PHENO.parquet,Primary consortium phenotypic database (all registered animals),625487,2026-10-29 19:47:24,6156,509,VERIFIED_PRESENT
+data/motrpac/PHENO.rda,Original R archive of consortium phenotype data,177157,2026-10-29 19:40:27,N/A,N/A,VERIFIED_PRESENT
+data/motrpac/TRNSCRPT_META.parquet,Primary transcriptomic biospecimen metadata,256351,2026-10-29 19:47:25,899,83,VERIFIED_PRESENT
+data/motrpac/TRNSCRPT_META.rda,Original R archive of transcriptomic metadata,96976,2026-10-29 19:41:46,N/A,N/A,VERIFIED_PRESENT
+data/raw/PHENO.rda,Raw copy of consortium phenotype database,177157,2026-10-29 19:40:27,N/A,N/A,VERIFIED_PRESENT
+data/raw/TRNSCRPT_META.rda,Raw copy of transcriptomic metadata,96976,2026-10-29 19:41:46,N/A,N/A,VERIFIED_PRESENT
+data/raw/TRNSCRPT_SKMGN_NORM_DATA.rda,Raw normalized counts for Gastrocnemius,1486436,2026-10-29 21:23:57,N/A,N/A,VERIFIED_PRESENT
+data/raw/TRNSCRPT_SKMVL_NORM_DATA.rda,Raw normalized counts for Vastus Lateralis,1493136,2026-10-29 21:23:59,N/A,N/A,VERIFIED_PRESENT
+data/raw/TRNSCRPT_WATSC_NORM_DATA.rda,Raw normalized counts for Subcutaneous WAT,1867756,2026-10-29 21:24:02,N/A,N/A,VERIFIED_PRESENT
+data/raw/TRNSCRPT_BAT_NORM_DATA.rda,Raw normalized counts for Brown Adipose Tissue,1699356,2026-10-29 21:24:05,N/A,N/A,VERIFIED_PRESENT
+data/processed/analysis_cohort.csv,Curated cohort manifest for all 50 sequenced rats,11378,2026-10-29 21:25:44,50,39,VERIFIED_PRESENT
+data/processed/phenotype_validated.csv,Validated physiological outcomes and covariates,8938,2026-10-29 21:25:44,50,29,VERIFIED_PRESENT
+data/processed/sample_mapping_validated.csv,Sample-to-animal mapping across all sequenced tissues,155216,2026-10-29 21:25:43,899,21,VERIFIED_PRESENT
+data/processed/SKMGN_normalized_expression.parquet,Log2 CPM expression matrix for Gastrocnemius,14928751,2026-10-29 21:25:51,50,13774,VERIFIED_PRESENT
+data/processed/SKMVL_normalized_expression.parquet,Log2 CPM expression matrix for Vastus Lateralis,15117739,2026-10-29 21:26:13,50,13973,VERIFIED_PRESENT
+data/processed/WATSC_normalized_expression.parquet,Log2 CPM expression matrix for Subcutaneous WAT,17999949,2026-10-29 21:26:35,50,16764,VERIFIED_PRESENT
+data/processed/BAT_normalized_expression.parquet,Log2 CPM expression matrix for Brown Adipose Tissue,17012852,2026-10-29 21:26:58,50,16154,VERIFIED_PRESENT
+scripts/stage7_1_experiment.py,Stage 7.1 master modeling and cross-validation script,35100,2026-10-30 09:16:54,N/A,N/A,VERIFIED_PRESENT
+scripts/stage7_2_validation_pipeline.py,Stage 7.2 independent validation pipeline script,11350,2026-10-30 09:35:12,N/A,N/A,VERIFIED_PRESENT
+stage7_1_model_optimisation/oof_predictions.csv,"Out-of-fold predictions array (37,200 rows)",4757829,2026-10-30 09:21:36,37200,10,VERIFIED_PRESENT
+stage7_1_model_optimisation/performance_comparison.csv,Model hierarchy performance table across 31 models,22939,2026-10-30 09:21:35,62,19,VERIFIED_PRESENT

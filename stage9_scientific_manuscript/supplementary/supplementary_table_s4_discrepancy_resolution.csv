@@ -1,0 +1,4 @@
+Comparison,Stage7_Reported,Stage8_Reported,Canonical_Value,Root_Cause,Resolution
+Tuned Ridge vs M1 Paired t-test,p=0.5989 (t=-0.5318),p=0.7970 (t=0.2596),p=0.4614 (MSE) / p=0.5778 (MAE),Stage 7 tested MSE; Stage 8 tested MAE; dummy variable scaling differences,Both non-significant; fail to beat M1
+Tuned Ridge vs M1 Wilcoxon,p=0.6702,p=0.8236,p=0.4901 (MSE) / p=0.5843 (MAE),Squared residual differences vs absolute residual differences,Non-parametric confirmation of null
+Tuned Ridge vs M1 Nadeau-Bengio,p=0.0481,p=0.1317,p=0.1317 (df=19),Repeat-level variance aggregation vs 100 outer fold variance,Resampled test fails to reach significance
